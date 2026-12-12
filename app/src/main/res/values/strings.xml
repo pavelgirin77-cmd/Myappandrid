@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Password App</string>
+    <string name="enter_password">Enter password</string>
+    <string name="wrong_password">Wrong password</string>
+    <string name="log_in">Log in</string>
+    <string name="access_granted">Access granted</string>
+    <string name="log_out">Log out</string>
+</resources>
